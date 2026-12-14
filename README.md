@@ -11,9 +11,11 @@ built on Arch Linux with its own KDE Plasma desktop.
 
 ### Repositories
 
-- **[packages](https://github.com/ChoutesOS/packages)**: the signed package repository of ChoutesOS ([packages.choutes.com](https://packages.choutes.com))
-- **[choutesos-kernel](https://github.com/ChoutesOS/choutesos-kernel)**: the ChoutesOS kernels, built from linux-tkg
-- **[.github](https://github.com/ChoutesOS/.github)**: logo, artwork, and community files
+| Repository | Contents |
+| --- | --- |
+| [choutesos-kernel](https://github.com/ChoutesOS/choutesos-kernel) | Choutes Kernel (`linux-choutes`): CachyOS and linux-tkg patches, with NVIDIA modules |
+| [packages](https://github.com/ChoutesOS/packages) | The signed package repository, served at [packages.choutes.com](https://packages.choutes.com) |
+| [.github](https://github.com/ChoutesOS/.github) | Logo, artwork, and the community files shared by every repository |
 
 ### Feedback
 
