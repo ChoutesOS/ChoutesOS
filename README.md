@@ -13,7 +13,9 @@ built on Arch Linux with its own KDE Plasma desktop.
 
 | Repository | Contents |
 | --- | --- |
-| [choutesos-kernel](https://github.com/ChoutesOS/choutesos-kernel) | Choutes Kernel (`linux-choutes`): CachyOS and linux-tkg patches, with NVIDIA modules |
+| [kernel](https://github.com/ChoutesOS/kernel) | The ChoutesOS kernel (`linux-choutes`): one kernel for every 64-bit PC, from Linux with selected CachyOS and linux-tkg patches, with its NVIDIA modules |
+| [installer](https://github.com/ChoutesOS/installer) | The installer: its steps, pages, and artwork (Calamares) |
+| [iso](https://github.com/ChoutesOS/iso) | The build of the live and installation image (archiso) |
 | [packages](https://github.com/ChoutesOS/packages) | The signed package repository, served at [packages.choutes.com](https://packages.choutes.com) |
 | [.github](https://github.com/ChoutesOS/.github) | Logo, artwork, and the community files shared by every repository |
 
